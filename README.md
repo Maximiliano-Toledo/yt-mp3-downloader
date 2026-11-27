@@ -1,5 +1,11 @@
 # yt-mp3-downloader
 
+## ⚡ Ctrl+C. Ctrl+V. Listo. Sin Enter, sin interfaz, sin vueltas: solo tu MP3.
+
+## ⚡ Ctrl+C. Ctrl+V. Done. No Enter, no UI, no fuss: just your MP3.
+
+---
+
 Paste a YouTube link into the terminal and it downloads as an MP3. You don't press Enter or anything else.
 
 ## Features
