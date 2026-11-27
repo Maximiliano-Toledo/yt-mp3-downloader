@@ -1,8 +1,8 @@
 # yt-mp3-downloader
 
-## ⚡ Ctrl+C. Ctrl+V. Listo. Sin Enter, sin interfaz, sin vueltas: solo tu MP3.
+## Ctrl+C. Ctrl+V. Listo. Sin Enter, sin interfaz: solo tu MP3.
 
-## ⚡ Ctrl+C. Ctrl+V. Done. No Enter, no UI, no fuss: just your MP3.
+## Ctrl+C. Ctrl+V. Done. No Enter, no UI: just your MP3.
 
 ---
 
